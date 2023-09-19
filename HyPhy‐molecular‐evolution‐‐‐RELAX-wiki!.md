@@ -27,7 +27,7 @@ macse_v1.2.jar -prog exportAlignment -align ycf2-alignment.fasta -codonForFinalS
 ## Now in R, read in all fasta files and your tree to check them against each other
 
 ```{r}
-library(phylotools)
+library(ape)
   
 clpP   <- read.dna(file = "clpP-new-alignment_macse_NT.fasta", format = "fasta", as.character = T)
 rpl2   <- read.dna(file = "rpl2-alignment_macse_NT.fasta",     format = "fasta", as.character = T)
