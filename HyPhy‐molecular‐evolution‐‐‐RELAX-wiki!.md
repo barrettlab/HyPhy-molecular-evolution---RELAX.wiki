@@ -56,6 +56,9 @@ tre <- read.tree("H4-boot-hyphy.tre")
 ##  Check in R whether tree and alignment contain all identical taxa
 
 ```{r}
+
+library(geiger)
+
 tmp <- name.check(tre,clpP)
 
 ## If taxa are missing from an alignment, drop them from the tree
